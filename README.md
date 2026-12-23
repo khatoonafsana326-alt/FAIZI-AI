@@ -1,0 +1,2 @@
+# FAIZI-AI
+FAIZI AI
